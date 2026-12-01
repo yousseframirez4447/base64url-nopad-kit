@@ -1,0 +1,17 @@
+{
+  "name": "base64url-nopad-kit",
+  "version": "0.1.0",
+  "description": "Converts bytes to and from unpadded base64url, as used in JWT.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "license": "BSD-3-Clause",
+  "dependencies": {}
+}
